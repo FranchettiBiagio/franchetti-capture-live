@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://franchettibiagio.github.io/franchetti-capture-live/sitemap.xml
